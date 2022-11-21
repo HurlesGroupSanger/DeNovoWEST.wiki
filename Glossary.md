@@ -10,9 +10,13 @@ A file that contains each non-reference position in a gene, annotated with the e
 A variant severity score for each variant based on how deleterious a variant is likely to be. The publication used observed enrichments across mutation consequence classes, presence in a high|low **shet** gene, CADD score for missense and nonsense variants, and missense constraint information.
 
 ### **shet**
-shet measures the estimated selective effect of heterozygous PTVs. This is listed in the weights file as True|False based on >=0.15 | <0.15 respectively. The metric is described here https://www.nature.com/articles/ng.3831
+shet measures the estimated selective effect of heterozygous PTVs. This is listed in the weights file as True|False based on >=0.15 | <0.15 respectively. The metric is described here https://www.nature.com/articles/ng.3831 http://genetics.bwh.harvard.edu/genescores/selection.html
 
 ### **CADD**
-CADD scores estimate the pathogenicity of mutations.https://www.nature.com/articles/ng.2892
+CADD scores estimate the pathogenicity of mutations.https://www.nature.com/articles/ng.2892 The publication used version 1.0. https://cadd.gs.washington.edu/download
+
+### **missense constraint**
+Regions of missense constraint seen in Exac. See here https://gnomad.broadinstitute.org/help/regional-constraint
+
 
 
