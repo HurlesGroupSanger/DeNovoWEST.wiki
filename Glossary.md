@@ -1,13 +1,16 @@
 *WIP*
 
 **mutation_model**
-A model that provides a per base mutation rate for each alternative allele at each base in a gene. This is used to calculate the expected number of mutations at each base given the expected rate and number of individuals of each sex in the cohort.
+A model that provides a per base mutation rate for each alternative allele at each base in a gene. This is used to calculate the expected number of mutations at each base given the expected rate and number of individuals of each sex in the cohort. The model used in the publication is described here :https://www.nature.com/articles/ng.3050 and the triplet based mutation rates are here : https://github.com/jeremymcrae/denovonear/tree/master/denovonear/data
 
 **rates_file**
+A file that contains each non-reference position in a gene, annotated with the expected mutation rate for that base from a **mutation_model** and the expected **consequence** annotated by denovonear, vep, or some other predictor.
 
 **weights**
+A variant severity score for each variant based on how deleterious a variant is likely to be. The publication used observed enrichments across mutation consequence classes, presence in a high|low **shet** gene, CADD score for missense and nonsense variants, and missense constraint information.
 
 **shet**
+shet measures the estimated selective effect of heterozygous PTVs. This is listed in the weights file as True|False based on >=0.15 | <0.15 respectively. https://www.nature.com/articles/ng.3831
 
 **mut_dict**
 
