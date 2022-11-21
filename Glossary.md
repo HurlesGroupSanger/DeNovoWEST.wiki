@@ -12,5 +12,7 @@ A variant severity score for each variant based on how deleterious a variant is 
 ### **shet**
 shet measures the estimated selective effect of heterozygous PTVs. This is listed in the weights file as True|False based on >=0.15 | <0.15 respectively. The metric is described here https://www.nature.com/articles/ng.3831
 
-### **mut_dict**
+### **CADD**
+CADD scores estimate the pathogenicity of mutations.https://www.nature.com/articles/ng.2892
+
 
