@@ -7,7 +7,7 @@ A model that provides a per base mutation rate for each alternative allele at ea
 A file that contains each non-reference position in a gene, annotated with the expected mutation rate for that base from a **mutation_model** and the expected **consequence** annotated by denovonear, vep, or some other predictor.
 
 ### **weights**
-A variant severity score for each variant based on how deleterious a variant is likely to be. The publication used observed enrichments across mutation consequence classes, presence in a high|low **shet** gene, CADD score for missense and nonsense variants, and missense constraint information.
+A variant severity score for each variant based on how deleterious a variant is likely to be. The publication used observed enrichments across mutation consequence classes, presence in a high|low **shet** gene, **CADD** score for missense and nonsense variants, and **missense constraint** information.
 
 ### **shet**
 shet measures the estimated selective effect of heterozygous PTVs. This is listed in the weights file as True|False based on >=0.15 | <0.15 respectively. The metric is described here https://www.nature.com/articles/ng.3831 http://genetics.bwh.harvard.edu/genescores/selection.html
