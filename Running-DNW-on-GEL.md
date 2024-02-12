@@ -9,3 +9,16 @@ channels:
 - conda-conda-forge
 - conda-bioconda
 ```
+
+### Bcftools
+
+Make sure that you have bcftools >= 1.19 installed
+
+### LSF
+
+Edit the *lsf.conf* file : 
+- adapt the clusterOptions `-P yourgroupname`
+- add `queue = 'short'` in the *process* block
+
+
+
