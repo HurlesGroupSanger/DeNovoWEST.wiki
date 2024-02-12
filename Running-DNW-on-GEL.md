@@ -1,3 +1,5 @@
+> Note : This wiki page is only meaningful for DNW 2.0 that is still a WIP
+
 A few adjustments are needed when running DNW on GEL
 
 ### Conda environment file
@@ -20,5 +22,7 @@ Edit the *lsf.conf* file :
 - adapt the clusterOptions `-P yourgroupname`
 - add `queue = 'short'` in the *process* block
 
+### Nextflow
+If running nextflow >= 22, add `conda.enabled = true` at the top of your main configuration file (e.g. nextflow.config.annotate)
 
 
