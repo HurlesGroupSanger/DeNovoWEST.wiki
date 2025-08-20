@@ -1,4 +1,3 @@
-*WIP*
 # Glossary
 
 ### **mutation_model**
@@ -18,9 +17,4 @@ CADD scores estimate the pathogenicity of mutations.https://www.nature.com/artic
 
 ### **missense constraint**
 Regions of missense constraint seen in Exac. See here https://gnomad.broadinstitute.org/help/regional-constraint
-
-# Resources
-The rates file used in the publication (B37)can be found here ftp://ftp.sanger.ac.uk/pub/project/ddd/rates
-The rates file for B38 is here ftp://ftp.sanger.ac.uk/pub/project/ddd/B38_rates/B38_merged_rates.gz
-This B38 file has been generated in the same way as the published rates data in ftp://ftp.sanger.ac.uk/pub/project/ddd/rates.
 

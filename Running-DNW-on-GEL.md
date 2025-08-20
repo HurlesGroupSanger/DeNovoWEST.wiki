@@ -1,4 +1,4 @@
-> Note : This wiki page is only meaningful for DNW 2.0 that is still a WIP
+🚧 **Under Development**: This page documents features in **DeNovoWEST 2.0**, which is not yet finalized.
 
 A few adjustments are needed when running DNW on GEL
 
